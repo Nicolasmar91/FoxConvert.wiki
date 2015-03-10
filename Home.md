@@ -1,6 +1,6 @@
 # FoxConvert
 
-Une convertisseur d'unité pour Firefox OS
+Une convertisseur d'unités, pour Firefox OS.
 
 [Présentation](https://github.com/Nicolasmar91/FoxConvert/wiki/Pr%C3%A9sentation)
 
