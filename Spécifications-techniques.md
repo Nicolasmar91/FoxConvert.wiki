@@ -2,19 +2,18 @@
 ### Les fichiers
 il y a 3 fichiers qui regroupent les données principales de l'application.
 
-units.json qui contient les informations de chaque unité
+**units.json** qui contient les informations de chaque unité
 
-categories.json qui correspond à toutes les différentes catégories d'unités
+**categories.json** qui correspond à toutes les différentes catégories d'unités
 
-constants.json qui contient la listes des constantes
-
+**constants.json** qui contient la listes des constantes
 
 
 Il y a deux autre fichiers qui servent à l'interface de l'application : 
 
-menu.json qui contient la liste des entrés du menu et le lien vers la page en question
+**menu.json** qui contient la liste des entrés du menu et le lien vers la page en question
 
-translates.json qui contient les traductions linguistique de l'IHM
+**translates.json** qui contient les traductions linguistique de l'IHM
 
 ### les traductions
 
