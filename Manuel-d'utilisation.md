@@ -2,7 +2,7 @@
 
 ### Etape 1
 
-Il vous faut d'abord sélectionner une catégorie dans la liste déroulante de la page d'accueil
+Il vous faut d'abord sélectionner une catégorie dans la liste déroulante de la page d'accueil.
 
 ### Etape 2
 
@@ -16,7 +16,7 @@ le résultat apparaitra automatiquement.
 L'accès au menu se fait en cliquant sur l'icône dans le coin supérieur droit.
 vous avez ainsi accès aux différents écrans en cliquant sur une des entrées du menu.
 
-## Changer les paramètre de l'application
+## Changer les paramètres de l'application
 Pour cela il faut vous rendre dans le menu paramètres
 
 Tout changement de valeur, est effectifs directement, pas besoin de validation.
