@@ -1,4 +1,4 @@
-# Conversion
+## Conversion
 
 **FoxConvert** est un outil qui permet de traduire toute valeur numérique d'une unité source vers une autre unité.
 
@@ -15,21 +15,21 @@ Par exemple, l'outil permet de savoir à quoi correspond une vitesse de 10m/s en
 
 L'application permet aussi de convertir des devises. Les taux de changes sont actualisés chaque jour en synchro avec les informations de la banque centrale européenne.
 
-# Constantes
+## Constantes
 
 Il est possible dans l'application d'accéder à une liste des constantes scientifiques les plus utilisés.
 Cette fonction est une sorte de mémo pour les personnes amenés à les utiliser régulièrement dans leurs calculs.
 
-# Paramètres
+## Paramètres
 
-## Langue
+### Langue
 Ce paramètre permet de changer la langue de l'application (interface uniquement pour l'instant)
 
-## Précision
+### Précision
 Ce paramètre permet de définir le nombre de chiffres significatifs à l'affichage du résultat
 
-## Notation
+### Notation
 Ce paramètre permet d'afficher le résultat sous forme de nombre décimal ou bien de notation exponentielle
 
-## Ordre de tri
+### Ordre de tri
 Ce paramètre permet de personnaliser l'affichage des constantes, par ordre alphabétique ou selon la valeur de la constante
