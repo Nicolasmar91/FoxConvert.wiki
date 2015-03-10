@@ -21,7 +21,7 @@ la traduction de l'application se fait par remplacement. Au chargement du docume
 
 
 
-# Methode de calcul
+# Méthode de calcul
 
 Chaque catégorie contient une unité dite "de référence", pour avoir un système le plus simple possible. Toutes unités, à un coefficient multiplicateur permettant de passé de l'unité de référence à l'unité cible (coef. = 1 pour l'unité de référence donc).
 
