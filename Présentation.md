@@ -1,3 +1,7 @@
+# FoxConvert
+
+Il s'agit d'une application de conversion d'unités de toutes sorte, y compris la conversion de devises.
+
 ## Conversion
 
 **FoxConvert** est un outil qui permet de traduire toute valeur numérique d'une unité source vers une autre unité.
